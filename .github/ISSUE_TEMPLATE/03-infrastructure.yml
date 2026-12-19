@@ -1,0 +1,41 @@
+name: Infrastructure request
+description: Request a resource or environment change.
+body:
+- type: markdown
+  attributes:
+    value: Use sanitized examples. Omit secrets, personal data, and private links from public issues.
+- type: input
+  id: affected-component
+  attributes:
+    label: Affected component
+    description: Identify the product, service, or repository.
+  validations:
+    required: true
+- type: textarea
+  id: environment-and-resources
+  attributes:
+    label: Environment and resources
+    description: Identify the target environment and desired resource changes.
+  validations:
+    required: true
+- type: textarea
+  id: access-risk-and-cost
+  attributes:
+    label: Access, risk, and cost
+    description: Explain permissions, data exposure, expected cost, and uncertainty.
+  validations:
+    required: true
+- type: textarea
+  id: verification-and-rollback
+  attributes:
+    label: Verification and rollback
+    description: How will you verify and safely reverse the change?
+  validations:
+    required: true
+- type: textarea
+  id: related-work-and-evidence
+  attributes:
+    label: Related work and evidence
+    description: List dependencies, related issues or PRs, and safe supporting evidence.
+  validations:
+    required: false

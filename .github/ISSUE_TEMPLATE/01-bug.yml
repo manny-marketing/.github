@@ -1,0 +1,41 @@
+name: Bug report
+description: Report unexpected behavior and its impact.
+body:
+- type: markdown
+  attributes:
+    value: Use sanitized examples. Omit secrets, personal data, and private links from public issues.
+- type: input
+  id: affected-component
+  attributes:
+    label: Affected component
+    description: Identify the product, service, or repository.
+  validations:
+    required: true
+- type: textarea
+  id: steps-to-reproduce
+  attributes:
+    label: Steps to reproduce
+    description: Include version, environment, and a minimal example.
+  validations:
+    required: true
+- type: textarea
+  id: expected-behavior
+  attributes:
+    label: Expected behavior
+    description: What should happen?
+  validations:
+    required: true
+- type: textarea
+  id: actual-behavior-and-impact
+  attributes:
+    label: Actual behavior and impact
+    description: What happened, how often, and who is affected?
+  validations:
+    required: true
+- type: textarea
+  id: related-work-and-evidence
+  attributes:
+    label: Related work and evidence
+    description: List dependencies, related issues or PRs, and safe supporting evidence.
+  validations:
+    required: false

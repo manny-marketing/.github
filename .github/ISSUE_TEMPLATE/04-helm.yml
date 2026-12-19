@@ -1,0 +1,41 @@
+name: Helm and deployment request
+description: Change chart configuration or plan a release.
+body:
+- type: markdown
+  attributes:
+    value: Use sanitized examples. Omit secrets, personal data, and private links from public issues.
+- type: input
+  id: affected-component
+  attributes:
+    label: Affected component
+    description: Identify the product, service, or repository.
+  validations:
+    required: true
+- type: textarea
+  id: chart-and-target
+  attributes:
+    label: Chart and target
+    description: Name the chart, versions, release, and environment.
+  validations:
+    required: true
+- type: textarea
+  id: configuration-and-rollout
+  attributes:
+    label: Configuration and rollout
+    description: Describe values, image references, dependencies, and ordering.
+  validations:
+    required: true
+- type: textarea
+  id: health-checks-and-rollback
+  attributes:
+    label: Health checks and rollback
+    description: State success criteria and the recovery version or steps.
+  validations:
+    required: true
+- type: textarea
+  id: related-work-and-evidence
+  attributes:
+    label: Related work and evidence
+    description: List dependencies, related issues or PRs, and safe supporting evidence.
+  validations:
+    required: false

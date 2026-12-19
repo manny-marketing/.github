@@ -1,0 +1,41 @@
+name: Documentation
+description: Correct or improve a guide, example, or reference.
+body:
+- type: markdown
+  attributes:
+    value: Use sanitized examples. Omit secrets, personal data, and private links from public issues.
+- type: input
+  id: affected-component
+  attributes:
+    label: Affected component
+    description: Identify the product, service, or repository.
+  validations:
+    required: true
+- type: textarea
+  id: audience-and-location
+  attributes:
+    label: Audience and location
+    description: Who needs the guidance and where should it live?
+  validations:
+    required: true
+- type: textarea
+  id: gap-and-proposed-change
+  attributes:
+    label: Gap and proposed change
+    description: What is missing or incorrect and what should readers learn?
+  validations:
+    required: true
+- type: textarea
+  id: verification
+  attributes:
+    label: Verification
+    description: How can a reader check the new instructions or examples?
+  validations:
+    required: true
+- type: textarea
+  id: related-work-and-evidence
+  attributes:
+    label: Related work and evidence
+    description: List dependencies, related issues or PRs, and safe supporting evidence.
+  validations:
+    required: false

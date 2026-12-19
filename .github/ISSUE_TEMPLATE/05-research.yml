@@ -1,0 +1,41 @@
+name: Research or investigation
+description: Investigate a question before choosing an approach.
+body:
+- type: markdown
+  attributes:
+    value: Use sanitized examples. Omit secrets, personal data, and private links from public issues.
+- type: input
+  id: affected-component
+  attributes:
+    label: Affected component
+    description: Identify the product, service, or repository.
+  validations:
+    required: true
+- type: textarea
+  id: question-and-decision
+  attributes:
+    label: Question and decision
+    description: What do you need to learn and which decision will it inform?
+  validations:
+    required: true
+- type: textarea
+  id: scope-and-method
+  attributes:
+    label: Scope and method
+    description: Describe evidence sources, hypotheses, and time limits.
+  validations:
+    required: true
+- type: textarea
+  id: expected-findings
+  attributes:
+    label: Expected findings
+    description: Define the deliverable, evidence needed, and how to compare options.
+  validations:
+    required: true
+- type: textarea
+  id: related-work-and-evidence
+  attributes:
+    label: Related work and evidence
+    description: List dependencies, related issues or PRs, and safe supporting evidence.
+  validations:
+    required: false
